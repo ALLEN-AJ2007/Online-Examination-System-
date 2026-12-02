@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225040017
+# Name: ALLEN PRAKASH J
+# Date:1/12/2026
 
 
 # AIM:
@@ -38,6 +38,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="1917" height="1043" alt="725361782-6f65f5c8-1ee6-4dd0-a993-be715e780f75" src="https://github.com/user-attachments/assets/59b887a3-7728-4cce-9f61-0f081519585f" />
 
 
 
@@ -58,12 +59,14 @@ Visually express any specific needs of a system and disseminate that information
 Create detailed charts that…
 
 
+<img width="745" height="746" alt="725362910-e1328200-6163-4bb2-b06e-907b942b70de" src="https://github.com/user-attachments/assets/f1715685-cc2d-4142-8b12-b5b83e07cc7a" />
 
 # COMMUNICTION DIAGRAM:
 
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
+<img width="722" height="447" alt="725363358-37f65ae3-8b78-4d04-97e3-9d59528d15ba" src="https://github.com/user-attachments/assets/344b001d-4af8-4287-9476-44c4948295d5" />
 
 
 
@@ -79,6 +82,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="930" height="527" alt="725363557-4150d60a-6a91-475b-8a70-d2110e90c01f" src="https://github.com/user-attachments/assets/d87f9e2c-eb6f-427b-af51-330200149847" />
 
 
 
@@ -97,6 +101,7 @@ Describe the steps performed in a UML use case.
 
 
 
+![Uploading 725363844-0044b2bb-4167-49d3-a1be-7b322d5f23e8.png…]()
 
 
 # SEQUENCE DIAGRAM
@@ -116,6 +121,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+![Uploading 725364011-234fb603-113b-4f23-9622-221836f8f849.png…]()
 
 
 
