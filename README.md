@@ -101,7 +101,8 @@ Describe the steps performed in a UML use case.
 
 
 
-![Uploading 725363844-0044b2bb-4167-49d3-a1be-7b322d5f23e8.png…]()
+<img width="1044" height="1506" alt="725363844-0044b2bb-4167-49d3-a1be-7b322d5f23e8" src="https://github.com/user-attachments/assets/e7cd982d-1933-4835-b60f-4927570f5b11" />
+
 
 
 # SEQUENCE DIAGRAM
@@ -121,9 +122,9 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
-![Uploading 725364011-234fb603-113b-4f23-9622-221836f8f849.png…]()
 
 
+<img width="935" height="716" alt="725364011-234fb603-113b-4f23-9622-221836f8f849" src="https://github.com/user-attachments/assets/3864d3cd-7187-42da-8252-6032291b081e" />
 
 
 
